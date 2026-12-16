@@ -1,0 +1,6 @@
+{
+  "name": "AZ | دارو و مکمل کبوتر",
+  "description": "فروشگاه و کاتالوگ تخصصی دارو، مکمل‌های غذایی، ویتامین‌ها و تجهیزات نگهداری کبوتر با امکان استعلام قیمت مستقیم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

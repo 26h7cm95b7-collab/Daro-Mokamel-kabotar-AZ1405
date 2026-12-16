@@ -1,0 +1,354 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سبد خرید و ثبت درخواست — AZ | دارو و مکمل کبوتر</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="125ce9aaccd294fe===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#071B3A',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#EDF0FF',
+        'on-primary-soft': '#071B3A',
+        'accent': '#F9B900',
+        'on-accent': '#071B3A',
+        'accent-soft': '#FFEFD5',
+        'on-accent-soft': '#261900',
+        'surface': '#FFFFFF',
+        'on-surface': '#071B3A',
+        'on-surface-muted': '#44474E',
+        'surface-container': '#F5F6F8',
+        'on-surface-container': '#071B3A',
+        'surface-container-high': '#E1E2EB',
+        'on-surface-container-high': '#071B3A',
+        'outline': '#C5C6CF',
+        'outline-subtle': '#E1E2EB',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#997000',
+        'on-warning': '#060606',
+        'warning-container': '#FFEFD5',
+        'on-warning-container': '#402D00',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '54px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-surface-container text-on-surface font-body">
+
+  <!-- Top Compliance Notice Bar -->
+  <div class="bg-primary text-on-primary py-gutter-xs px-page-margin">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+      <p class="font-label text-label-sm">ثبت سبد خرید جهت استعلام قیمت و تایید نهایی — محاسبه مبالغ تا زمان درج قیمت توسط مدیر غیرفعال است</p>
+      <a href="https://t.me/AZ_Pigeon_Support" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline font-label text-label-sm">تلگرام پشتیبانی AZ</a>
+    </div>
+  </div>
+
+  <!-- Shared Header -->
+  <header class="bg-surface border-b border-outline-subtle sticky top-0 z-30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <a href="../homepage/Homepage.html" class="flex items-center gap-gutter-sm shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBS4d_FRKAKdkrM9-TKX7bbBF3AWuICXFI1oRs-ewZArO1rgDcQgpxWOaPmbbdc965s8P7I410ilSwiebmmDTQn0TxQUS-GAlohsvJ2YVEOeYZnc3c1ztGbUFTnqwdkOz1ejYbCZrfChDvccktQeYI1uDd17nh6Hw43PmzHXtkJfZurVgGmoVbFQI2Ga1dT3boBUqim499oUrpvS6sMj_-12Rckpfvf8ufiZ8vCXb1thaYUGqz8kY92Kllp" alt="لوگوی AZ | دارو و مکمل کبوتر" class="h-12 w-12 object-contain rounded" data-stitch-original-src="e124fceb21328d4b===../../uploads/photo_32243635075_x-69d552.jpg">
+        <div class="flex flex-col">
+          <span class="font-title text-title-md text-primary">AZ | دارو و مکمل کبوتر</span>
+          <span class="font-label text-label-sm text-on-surface-muted">مرجع تخصصی سلامت کبوتر</span>
+        </div>
+      </a>
+
+      <nav aria-label="منوی اصلی" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../homepage/Homepage.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary">خانه</a>
+        <a href="../shop/Shop.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary">فروشگاه</a>
+        <a href="../homepage/Homepage.html#categories" class="font-label text-label-lg text-on-surface-muted hover:text-primary">دسته‌بندی محصولات</a>
+        <a href="../about-support/AboutSupport.html#about" class="font-label text-label-lg text-on-surface-muted hover:text-primary">درباره ما</a>
+        <a href="../about-support/AboutSupport.html#contact" class="font-label text-label-lg text-on-surface-muted hover:text-primary">تماس با ما</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../cart-checkout/CartCheckout.html" aria-label="سبد خرید" class="relative inline-flex items-center justify-center rounded-full bg-primary text-on-primary p-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+          <span id="cart-badge" class="absolute -top-1 -left-1 inline-flex items-center justify-center min-w-5 h-5 rounded-full bg-accent text-on-accent px-gutter-xs font-label text-label-sm">۲</span>
+        </a>
+        <a href="../about-support/AboutSupport.html#contact" aria-label="حساب کاربری" class="inline-flex items-center justify-center rounded-full bg-surface-container text-on-surface p-gutter-sm hover:bg-surface-container-high">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 py-gutter-xl">
+    <div class="max-w-7xl mx-auto px-page-margin">
+      <div class="mb-gutter-lg">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary mb-gutter-xs">سبد خرید و ثبت درخواست استعلام</h1>
+        <p class="font-body text-body-md text-on-surface-muted">
+          اقلام انتخاب‌شده خود را بررسی کنید و اطلاعات تماس خود را برای دریافت قیمت و هماهنگی ارسال ثبت نمایید.
+        </p>
+      </div>
+
+      <div id="cart-layout" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Cart Items Column -->
+        <section class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="bg-surface rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-title text-title-lg text-primary border-b border-outline-subtle pb-gutter-sm">محصولات انتخاب‌شده</h2>
+
+            <!-- Item 1 -->
+            <div class="cart-item flex flex-col sm:flex-row items-center justify-between gap-gutter-md pb-gutter-md border-b border-outline-subtle">
+              <div class="flex items-center gap-gutter-md w-full sm:w-auto">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_jmPcH0FqNDmfHX2DQctCvE8kqHLHsu7CqohOENn3km93bnvHGr-ZiWBbXV20zAW-FZYbq61ORfnjbj9zibJ7vNlIu04GsXTweq6vJwj1UXcjTYr35JEwrRX4Qz5d3zHxzpTXMxpzh48z9joYdepfb49c551_AUrklhHLVGZcvacv0RKe7FyoGGy4yYYPH8HYEk3wVHH7QvbGm1b-IxCxJHz-wfQEkUGRIHE8CMN4pVJjUUvKjHimrUPL" alt="پودر تریکو پلاس" class="w-20 h-20 object-contain bg-surface-container rounded p-gutter-xs shrink-0" data-stitch-original-src="579b0c2f9eb45e03===../../uploads/photo_32243734402_x-1efc95.jpg">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-md text-primary">پودر تریکو پلاس ۲۵۰ گرم (Tricho Plus)</h3>
+                  <span class="font-label text-label-sm text-on-surface-muted">Versele-Laga Oropharma</span>
+                  <a href="https://t.me/AZ_Pigeon_Support" target="_blank" rel="noopener noreferrer" class="inline-flex self-start items-center gap-gutter-xs rounded bg-accent text-on-accent px-gutter-sm py-gutter-xs font-label text-label-sm hover:bg-warning-container">
+                    <span>استعلام قیمت</span>
+                  </a>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <div class="inline-flex items-center rounded border border-outline-subtle bg-surface-container">
+                  <button type="button" class="qty-dec px-gutter-sm py-gutter-xs font-title text-title-md text-primary">-</button>
+                  <span class="qty-num px-gutter-sm py-gutter-xs font-label text-label-lg text-primary tabular-nums">۱</span>
+                  <button type="button" class="qty-inc px-gutter-sm py-gutter-xs font-title text-title-md text-primary">+</button>
+                </div>
+                <button type="button" aria-label="حذف محصول" class="remove-item inline-flex items-center justify-center rounded bg-error-container text-on-error-container p-gutter-xs hover:opacity-80">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="cart-item flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md w-full sm:w-auto">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHaKWx7t1mRvpYzr0hSD5l9rm_1rDOOg_eAt-bZ8s--RVVCbpd8cksFdjGlXmI5dh12N-IgDzX_yC4B1CrNiHBVEp1Ttua3IkOkcT-y9WpiTo9LTPv4A8upoC4tIKnapcSRc5QQNhCExggMFqvfprHlrGgzeyHYXLkrhkKuJSJ7aWPe7nsAgulFf2WX_5PsBY4cn6mDhGXYkN7mNWajKekDAYGPtXfeIQlkAJTXzPTbODCsJNB7VAywYHQ" alt="پروباک ۱۰۰۰" class="w-20 h-20 object-contain bg-surface-container rounded p-gutter-xs shrink-0" data-stitch-original-src="29049c40dc93008b===../../uploads/photo_32243735323_x-0cbb62.jpg">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-title text-title-md text-primary">پروباک ۱۰۰۰ (Probac 1000)</h3>
+                  <span class="font-label text-label-sm text-on-surface-muted">Dr. Brockamp</span>
+                  <a href="https://t.me/AZ_Pigeon_Support" target="_blank" rel="noopener noreferrer" class="inline-flex self-start items-center gap-gutter-xs rounded bg-accent text-on-accent px-gutter-sm py-gutter-xs font-label text-label-sm hover:bg-warning-container">
+                    <span>استعلام قیمت</span>
+                  </a>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <div class="inline-flex items-center rounded border border-outline-subtle bg-surface-container">
+                  <button type="button" class="qty-dec px-gutter-sm py-gutter-xs font-title text-title-md text-primary">-</button>
+                  <span class="qty-num px-gutter-sm py-gutter-xs font-label text-label-lg text-primary tabular-nums">۱</span>
+                  <button type="button" class="qty-inc px-gutter-sm py-gutter-xs font-title text-title-md text-primary">+</button>
+                </div>
+                <button type="button" aria-label="حذف محصول" class="remove-item inline-flex items-center justify-center rounded bg-error-container text-on-error-container p-gutter-xs hover:opacity-80">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Disabled Price Calculation Notice -->
+          <div class="bg-warning-container text-on-warning-container rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">info</span>
+            <p class="font-body text-body-md">
+              محاسبه جمع کل، هزینه ارسال و درگاه پرداخت آنلاین تا زمان درج قیمت نهایی توسط مدیریت فروشگاه غیرفعال است. پس از ثبت درخواست، قیمت اقلام از طریق پشتیبانی تلگرام یا تماس تلفنی اعلام خواهد شد.
+            </p>
+          </div>
+        </section>
+
+        <!-- Checkout / Order Inquiry Form Column -->
+        <section class="lg:col-span-5 bg-surface rounded-xl border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-title text-title-lg text-primary border-b border-outline-subtle pb-gutter-sm">فرم ثبت درخواست و مشخصات ارسال</h2>
+
+          <form id="checkout-form" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-primary">نام و نام خانوادگی</span>
+              <input type="text" required placeholder="مثال: علی رضایی" class="w-full rounded border border-outline-subtle bg-surface-container px-gutter-md py-gutter-sm text-body-md text-on-surface focus:bg-surface focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-primary">شماره تماس (موبایل یا تلگرام)</span>
+              <input type="tel" required inputmode="numeric" placeholder="۰۹۱۲۰۰۰۰۰۰۰" class="w-full rounded border border-outline-subtle bg-surface-container px-gutter-md py-gutter-sm text-body-md text-on-surface focus:bg-surface focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-primary">نشانی دقیق ارسال</span>
+              <textarea rows="3" required placeholder="استان، شهر، خیابان، پلاک و کد پستی..." class="w-full rounded border border-outline-subtle bg-surface-container px-gutter-md py-gutter-sm text-body-md text-on-surface focus:bg-surface focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+            </label>
+
+            <!-- Order Summary (No Prices) -->
+            <div class="bg-surface-container rounded-lg p-gutter-md border border-outline-subtle flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-md text-primary">خلاصه درخواست</span>
+              <div class="flex items-center justify-between font-body text-body-md text-on-surface-muted">
+                <span>تعداد کل اقلام:</span>
+                <span id="summary-count" class="font-label text-label-lg text-primary tabular-nums">۲ عدد</span>
+              </div>
+              <div class="flex items-center justify-between font-body text-body-md text-on-surface-muted">
+                <span>وضعیت قیمت‌گذاری:</span>
+                <span class="font-label text-label-sm text-primary">تعیین پس از استعلام قیمت</span>
+              </div>
+            </div>
+
+            <!-- Payment Method Placeholder -->
+            <div class="bg-surface-container rounded-lg p-gutter-md border border-outline-subtle flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">payments</span>
+                <span class="font-label text-label-lg text-primary">روش پرداخت (آماده اتصال در آینده)</span>
+              </div>
+              <span class="font-label text-label-sm text-on-surface-muted">هماهنگی پس از استعلام</span>
+            </div>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded bg-accent text-on-accent px-gutter-lg py-gutter-md shadow-sm hover:bg-warning-container">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+              <span class="font-label text-label-lg">ثبت درخواست سفارش و استعلام قیمت</span>
+            </button>
+
+            <a href="https://t.me/AZ_Pigeon_Support" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded bg-primary text-on-primary px-gutter-lg py-gutter-sm hover:opacity-90">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              <span class="font-label text-label-lg">استعلام قیمت مستقیم در تلگرام</span>
+            </a>
+          </form>
+
+          <div id="submit-success" hidden class="rounded-lg bg-success-container text-on-success-container p-gutter-md font-body text-body-md">
+            درخواست شما با موفقیت ثبت شد. همکاران ما در اسرع وقت برای اعلام قیمت و هماهنگی ارسال با شما تماس خواهند گرفت.
+          </div>
+        </section>
+      </div>
+
+      <!-- Empty Cart State -->
+      <div id="empty-cart" hidden class="bg-surface rounded-xl border border-outline-subtle p-section text-center flex flex-col items-center gap-gutter-md">
+        <span class="inline-flex items-center justify-center rounded-full bg-surface-container text-on-surface-muted p-gutter-lg">
+          <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">remove_shopping_cart</span>
+        </span>
+        <h2 class="font-headline text-headline-md text-primary">سبد خرید شما خالی است</h2>
+        <p class="font-body text-body-md text-on-surface-muted max-w-md">
+          برای انتخاب دارو یا مکمل کبوتر و ثبت استعلام قیمت، وارد صفحه فروشگاه شوید.
+        </p>
+        <a href="../shop/Shop.html" class="rounded bg-accent text-on-accent px-gutter-xl py-gutter-sm font-label text-label-lg hover:bg-warning-container">
+          مشاهده محصولات فروشگاه
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-primary text-on-primary pt-section pb-gutter-xl mt-section">
+    <div class="max-w-7xl mx-auto px-page-margin flex flex-col md:flex-row items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBS4d_FRKAKdkrM9-TKX7bbBF3AWuICXFI1oRs-ewZArO1rgDcQgpxWOaPmbbdc965s8P7I410ilSwiebmmDTQn0TxQUS-GAlohsvJ2YVEOeYZnc3c1ztGbUFTnqwdkOz1ejYbCZrfChDvccktQeYI1uDd17nh6Hw43PmzHXtkJfZurVgGmoVbFQI2Ga1dT3boBUqim499oUrpvS6sMj_-12Rckpfvf8ufiZ8vCXb1thaYUGqz8kY92Kllp" alt="لوگوی AZ | دارو و مکمل کبوتر" class="h-10 w-10 object-contain rounded bg-surface p-gutter-xs" data-stitch-original-src="e124fceb21328d4b===../../uploads/photo_32243635075_x-69d552.jpg">
+        <span class="font-title text-title-md text-on-primary">AZ | دارو و مکمل کبوتر</span>
+      </div>
+      <p class="font-label text-label-sm text-primary-soft">فروش داروهای دامپزشکی تحت نظارت و صرفاً برای خریداران مجاز قانونی انجام می‌شود.</p>
+      <p class="font-label text-label-sm text-accent">© ۱۴۰۵ AZ | دارو و مکمل کبوتر</p>
+    </div>
+  </footer>
+
+  <script>
+    function updateCartTotals() {
+      const items = document.querySelectorAll('.cart-item');
+      let totalQty = 0;
+      items.forEach(item => {
+        totalQty += parseInt(item.dataset.qty || '1', 10);
+      });
+      document.getElementById('cart-badge').textContent = totalQty.toLocaleString('fa-IR');
+      document.getElementById('summary-count').textContent = totalQty.toLocaleString('fa-IR') + ' عدد';
+      if (items.length === 0) {
+        document.getElementById('cart-layout').hidden = true;
+        document.getElementById('empty-cart').hidden = false;
+      }
+    }
+
+    document.querySelectorAll('.cart-item').forEach(item => {
+      item.dataset.qty = '1';
+      const numEl = item.querySelector('.qty-num');
+      item.querySelector('.qty-inc').addEventListener('click', () => {
+        const next = parseInt(item.dataset.qty, 10) + 1;
+        item.dataset.qty = String(next);
+        numEl.textContent = next.toLocaleString('fa-IR');
+        updateCartTotals();
+      });
+      item.querySelector('.qty-dec').addEventListener('click', () => {
+        const cur = parseInt(item.dataset.qty, 10);
+        if (cur > 1) {
+          item.dataset.qty = String(cur - 1);
+          numEl.textContent = (cur - 1).toLocaleString('fa-IR');
+          updateCartTotals();
+        }
+      });
+      item.querySelector('.remove-item').addEventListener('click', () => {
+        item.remove();
+        updateCartTotals();
+      });
+    });
+
+    document.getElementById('checkout-form')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('submit-success').hidden = false;
+    });
+  </script>
+
+
+</body></html>

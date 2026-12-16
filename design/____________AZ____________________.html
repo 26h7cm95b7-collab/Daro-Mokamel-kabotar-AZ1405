@@ -1,0 +1,698 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحه اصلی — AZ | دارو و مکمل کبوتر</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="125ce9aaccd294fe===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#071B3A',
+        'on-primary': '#FFFFFF',
+        'primary-soft': '#EDF0FF',
+        'on-primary-soft': '#071B3A',
+        'accent': '#F9B900',
+        'on-accent': '#071B3A',
+        'accent-soft': '#FFEFD5',
+        'on-accent-soft': '#261900',
+        'surface': '#FFFFFF',
+        'on-surface': '#071B3A',
+        'on-surface-muted': '#44474E',
+        'surface-container': '#F5F6F8',
+        'on-surface-container': '#071B3A',
+        'surface-container-high': '#E1E2EB',
+        'on-surface-container-high': '#071B3A',
+        'outline': '#C5C6CF',
+        'outline-subtle': '#E1E2EB',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#997000',
+        'on-warning': '#060606',
+        'warning-container': '#FFEFD5',
+        'on-warning-container': '#402D00',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '54px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-surface text-on-surface font-body">
+
+  <!-- Top Compliance Notice Bar -->
+  <div class="bg-primary text-on-primary py-gutter-xs px-page-margin">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm">
+        عرضه داروهای مجاز دامپزشکی ویژه خریداران مجاز — استعلام قیمت مستقیم از طریق پشتیبانی تلگرام AZ
+      </p>
+      <a href="#inquiry-support" class="inline-flex items-center gap-gutter-xs text-accent hover:underline">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">پشتیبانی و استعلام قیمت</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Shared Header -->
+  <header class="bg-surface border-b border-outline-subtle sticky top-0 z-30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+      <!-- Brand Logo (Right in RTL) -->
+      <a href="../homepage/Homepage.html" class="flex items-center gap-gutter-sm shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBS4d_FRKAKdkrM9-TKX7bbBF3AWuICXFI1oRs-ewZArO1rgDcQgpxWOaPmbbdc965s8P7I410ilSwiebmmDTQn0TxQUS-GAlohsvJ2YVEOeYZnc3c1ztGbUFTnqwdkOz1ejYbCZrfChDvccktQeYI1uDd17nh6Hw43PmzHXtkJfZurVgGmoVbFQI2Ga1dT3boBUqim499oUrpvS6sMj_-12Rckpfvf8ufiZ8vCXb1thaYUGqz8kY92Kllp" alt="لوگوی AZ | دارو و مکمل کبوتر" class="h-12 w-12 object-contain rounded" data-stitch-original-src="e124fceb21328d4b===../../uploads/photo_32243635075_x-69d552.jpg">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-primary">AZ | دارو و مکمل کبوتر</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">مرجع تخصصی سلامت کبوتر</span>
+        </div>
+      </a>
+
+      <!-- Main Navigation -->
+      <nav aria-label="منوی اصلی" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../homepage/Homepage.html" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-accent pb-gutter-xs">خانه</a>
+        <a href="../shop/Shop.html" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">فروشگاه</a>
+        <a href="#categories" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">دسته‌بندی محصولات</a>
+        <a href="../about-support/AboutSupport.html#about" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">درباره ما</a>
+        <a href="../about-support/AboutSupport.html#contact" class="font-label text-label-lg text-on-surface-muted hover:text-primary transition-colors duration-state-change">تماس با ما</a>
+      </nav>
+
+      <!-- Search + Actions -->
+      <div class="flex items-center gap-gutter-sm flex-1 lg:flex-initial justify-end">
+        <form action="../shop/Shop.html" method="get" class="hidden md:flex items-center relative w-64">
+          <span class="material-symbols-outlined text-title-md text-on-surface-muted absolute right-gutter-sm pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" name="q" placeholder="جستجوی دارو، مکمل یا برند..." aria-label="جستجوی محصول" class="w-full rounded-full border border-outline-subtle bg-surface-container pr-9 pl-gutter-md py-gutter-xs text-body-md text-on-surface placeholder:text-on-surface-muted focus:bg-surface focus:border-primary focus:ring-1 focus:ring-primary">
+        </form>
+
+        <a href="../cart-checkout/CartCheckout.html" aria-label="سبد خرید" class="relative inline-flex items-center justify-center rounded-full bg-surface-container text-on-surface p-gutter-sm hover:bg-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_cart</span>
+          <span id="header-cart-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-1 -left-1 inline-flex items-center justify-center min-w-5 h-5 rounded-full bg-accent text-on-accent px-gutter-xs font-label text-label-sm">۲</span>
+        </a>
+
+        <a href="../about-support/AboutSupport.html#contact" aria-label="حساب کاربری" class="inline-flex items-center justify-center rounded-full bg-surface-container text-on-surface p-gutter-sm hover:bg-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="باز کردن منو" class="lg:hidden inline-flex items-center justify-center rounded-full bg-surface-container text-on-surface p-gutter-sm hover:bg-surface-container-high">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" hidden class="lg:hidden border-t border-outline-subtle bg-surface px-page-margin py-gutter-md">
+      <form action="../shop/Shop.html" method="get" class="mb-gutter-md relative flex items-center">
+        <span class="material-symbols-outlined text-title-md text-on-surface-muted absolute right-gutter-sm pointer-events-none" aria-hidden="true">search</span>
+        <input type="search" name="q" placeholder="جستجوی دارو، مکمل یا برند..." class="w-full rounded-full border border-outline-subtle bg-surface-container pr-9 pl-gutter-md py-gutter-xs text-body-md text-on-surface">
+      </form>
+      <nav class="flex flex-col gap-gutter-sm">
+        <a href="../homepage/Homepage.html" class="font-label text-label-lg text-primary py-gutter-xs">خانه</a>
+        <a href="../shop/Shop.html" class="font-label text-label-lg text-on-surface-muted py-gutter-xs">فروشگاه</a>
+        <a href="#categories" class="font-label text-label-lg text-on-surface-muted py-gutter-xs">دسته‌بندی محصولات</a>
+        <a href="../about-support/AboutSupport.html#about" class="font-label text-label-lg text-on-surface-muted py-gutter-xs">درباره ما</a>
+        <a href="../about-support/AboutSupport.html#contact" class="font-label text-label-lg text-on-surface-muted py-gutter-xs">تماس با ما</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="bg-primary text-on-primary py-section">
+      <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <span class="inline-flex self-start items-center gap-gutter-xs rounded-full bg-accent text-on-accent px-gutter-md py-gutter-xs">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">برای اولین بار؛ داروهای بسیار باکیفیت از بهترین برندها</span>
+          </span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary text-balance">
+            سلامتی کبوترهای شما، اولویت ماست
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-primary-soft max-w-prose text-pretty">
+            انواع دارو، مکمل و محصولات مراقبتی کبوتر — همه محصولات از چین به صورت قانونی وارد شده است و همراه با مشخصات دقیق تولیدکننده و امکان استعلام قیمت سریع عرضه می‌شوند.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <a href="../shop/Shop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded bg-accent text-on-accent px-gutter-xl py-gutter-md shadow-sm transition-colors duration-state-change hover:bg-warning-container">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">مشاهده محصولات</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </a>
+            <a href="#inquiry-support" class="inline-flex items-center justify-center gap-gutter-sm rounded border border-outline bg-primary text-on-primary px-gutter-lg py-gutter-md transition-opacity duration-state-change hover:opacity-90">
+              <span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">استعلام قیمت در تلگرام و واتساپ</span>
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="rounded-xl overflow-hidden border border-outline shadow-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCzzbOzlKsKUF1jRa0v6vUvM-PKvrN6Xk3LJf7_Zzl1i4FIRuYCxi8tsBmyusFJNt3W2HT0A9dvBxuS_1s2YLFcCbU_k1NDhJkiGebaWMo2aB_lSbzDN56rLbF3KTQCuaU1lByFsT0JL0fGZavAUrf6AoQRkkS7zb_bmWyWtKDJaND0mvvQ_upphyADCelbByBRk1jHP16Aag4Xt0vwRYD4pHU4ZGurEF-ZvrYT15TGJ2ch9qoqBOw3vaPC" alt="کبوتر سالم در کنار محصولات تخصصی دارو و مکمل کبوتر" class="w-full h-auto object-cover" data-stitch-original-src="7f13981514d250cf===../../images/hero_pigeon_care.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Categories (6 Categories) -->
+    <section id="categories" class="py-section bg-surface-container">
+      <div class="max-w-7xl mx-auto px-page-margin">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary mb-gutter-xs">دسته‌بندی محصولات</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">برای اولین بار؛ داروهای بسیار باکیفیت از بهترین شرکت‌های تخصصی کبوتر (همه محصولات از چین به صورت قانونی وارد شده است)</p>
+          </div>
+          <a href="../shop/Shop.html" class="font-label text-label-lg text-primary hover:underline inline-flex items-center gap-gutter-xs">
+            <span>مشاهده همه در فروشگاه</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-gutter-md items-stretch">
+          <a href="../shop/Shop.html?cat=medicine" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm p-gutter-lg flex flex-col items-center text-center gap-gutter-sm transition-shadow duration-state-change hover:shadow-md">
+            <span class="inline-flex items-center justify-center rounded-full bg-primary-soft text-on-primary-soft p-gutter-md">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">medication</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">داروهای کبوتر</h3>
+          </a>
+
+          <a href="../shop/Shop.html?cat=supplement" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm p-gutter-lg flex flex-col items-center text-center gap-gutter-sm transition-shadow duration-state-change hover:shadow-md">
+            <span class="inline-flex items-center justify-center rounded-full bg-accent-soft text-on-accent-soft p-gutter-md">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">nutrition</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">مکمل‌های غذایی</h3>
+          </a>
+
+          <a href="../shop/Shop.html?cat=vitamin" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm p-gutter-lg flex flex-col items-center text-center gap-gutter-sm transition-shadow duration-state-change hover:shadow-md">
+            <span class="inline-flex items-center justify-center rounded-full bg-primary-soft text-on-primary-soft p-gutter-md">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">science</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">ویتامین‌ها</h3>
+          </a>
+
+          <a href="../shop/Shop.html?cat=booster" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm p-gutter-lg flex flex-col items-center text-center gap-gutter-sm transition-shadow duration-state-change hover:shadow-md">
+            <span class="inline-flex items-center justify-center rounded-full bg-accent-soft text-on-accent-soft p-gutter-md">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">bolt</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">محصولات تقویتی</h3>
+          </a>
+
+          <a href="../shop/Shop.html?cat=hygiene" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm p-gutter-lg flex flex-col items-center text-center gap-gutter-sm transition-shadow duration-state-change hover:shadow-md">
+            <span class="inline-flex items-center justify-center rounded-full bg-primary-soft text-on-primary-soft p-gutter-md">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">clean_hands</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">محصولات بهداشتی و مراقبتی</h3>
+          </a>
+
+          <a href="../shop/Shop.html?cat=equipment" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm p-gutter-lg flex flex-col items-center text-center gap-gutter-sm transition-shadow duration-state-change hover:shadow-md">
+            <span class="inline-flex items-center justify-center rounded-full bg-accent-soft text-on-accent-soft p-gutter-md">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">inventory_2</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">تجهیزات و لوازم کبوتر</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products (NO PRICES — Price Inquiry Button Only) -->
+    <section class="py-section bg-surface">
+      <div class="max-w-7xl mx-auto px-page-margin">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary mb-gutter-xs">محصولات منتخب</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">برای دریافت قیمت روز و مشاوره خرید، روی دکمه «استعلام قیمت» کلیک کنید</p>
+          </div>
+          <a href="../shop/Shop.html" class="font-label text-label-lg text-primary hover:underline inline-flex items-center gap-gutter-xs">
+            <span>مشاهده تمام محصولات</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Product 1: Tricho Plus -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm overflow-hidden flex flex-col justify-between transition-shadow duration-state-change hover:shadow-md">
+            <div class="bg-surface-container p-gutter-md flex items-center justify-center aspect-square relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_jmPcH0FqNDmfHX2DQctCvE8kqHLHsu7CqohOENn3km93bnvHGr-ZiWBbXV20zAW-FZYbq61ORfnjbj9zibJ7vNlIu04GsXTweq6vJwj1UXcjTYr35JEwrRX4Qz5d3zHxzpTXMxpzh48z9joYdepfb49c551_AUrklhHLVGZcvacv0RKe7FyoGGy4yYYPH8HYEk3wVHH7QvbGm1b-IxCxJHz-wfQEkUGRIHE8CMN4pVJjUUvKjHimrUPL" alt="پودر تریکو پلاس ورسله لاگا ۲۵۰ گرم" class="w-full h-full object-contain rounded" data-stitch-original-src="579b0c2f9eb45e03===../../uploads/photo_32243734402_x-1efc95.jpg">
+              <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center rounded-full bg-success-container text-on-success-container px-gutter-sm py-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">موجود</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Versele-Laga Oropharma</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">پودر تریکو پلاس ۲۵۰ گرم (Tricho Plus)</h3>
+              </header>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <a href="#inquiry-support" class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-accent text-on-accent px-gutter-md py-gutter-sm transition-colors duration-state-change hover:bg-warning-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">استعلام قیمت</span>
+                </a>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" class="add-to-cart-btn inline-flex items-center justify-center rounded bg-primary text-on-primary px-gutter-sm py-gutter-sm transition-opacity duration-state-change hover:opacity-90">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">افزودن به سبد خرید</span>
+                  </button>
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center rounded border border-outline-subtle bg-surface text-on-surface px-gutter-sm py-gutter-sm transition-colors duration-state-change hover:bg-surface-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">جزئیات محصول</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 2: ParaStop -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm overflow-hidden flex flex-col justify-between transition-shadow duration-state-change hover:shadow-md">
+            <div class="bg-surface-container p-gutter-md flex items-center justify-center aspect-square relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC6YDzUfTSmXDlU4md2x41rxd_nh-If1ky3FJHSKgHUIns6ZXtKum8ADxLT8J50-lVlyhFSG289hH9XK0_IyGRXU7xpph2n2slGgAAOMHaQ88nD6iVeVR5RdbxgAyfwkCpdP_iExLbPGRUbYQbvp2y-6XNaVaHNiOucKdEOp9KCCcwUtaznCPToz8Ck9_ft2DGGQfw-sQS6ydWydS59FtbzTyfpaRdqienYXZ3x6OdxXErjlVbJNhQ98uA" alt="پاراستاپ بلژیکا دی ورد" class="w-full h-full object-contain rounded" data-stitch-original-src="3d2bc05efd9fc045===../../uploads/photo_32243734392_x-0588a5.jpg">
+              <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center rounded-full bg-success-container text-on-success-container px-gutter-sm py-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">موجود</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Belgica de Weerd</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">پاراستاپ (ParaStop)</h3>
+              </header>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <a href="#inquiry-support" class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-accent text-on-accent px-gutter-md py-gutter-sm transition-colors duration-state-change hover:bg-warning-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">استعلام قیمت</span>
+                </a>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" class="add-to-cart-btn inline-flex items-center justify-center rounded bg-primary text-on-primary px-gutter-sm py-gutter-sm transition-opacity duration-state-change hover:opacity-90">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">افزودن به سبد خرید</span>
+                  </button>
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center rounded border border-outline-subtle bg-surface text-on-surface px-gutter-sm py-gutter-sm transition-colors duration-state-change hover:bg-surface-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">جزئیات محصول</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 3: Muscle Power Plus -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm overflow-hidden flex flex-col justify-between transition-shadow duration-state-change hover:shadow-md">
+            <div class="bg-surface-container p-gutter-md flex items-center justify-center aspect-square relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfga-S_otnuHfsPBiJjCQjzaYuxN7IYI3x5aMQKvbh9t5uxJmxYnl8ZjGHEJS44EaBXq1zUHvbYDQ_UU8bn8oGiQ5aTJpkCDttcpbtYTyozwrQ45lGa7fZ5PYYHV9l0rh2i7kQ6DWCjyg5jDBqMD8L-Wtdkm4FHvRSFs73IALMq7lXIocP1-QBn9KHkGm8m-fs8FO1ces-RNVMn9Pfv-NQpjdWlpvGH6l2KG2UjUjeHm6xZwFsFh6_dmg" alt="ماسکل پاور پلاس ۲۵۰ گرم" class="w-full h-full object-contain rounded" data-stitch-original-src="5f4b6ec4c6956471===../../uploads/photo_32243734442_x-a179ec.jpg">
+              <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center rounded-full bg-success-container text-on-success-container px-gutter-sm py-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">موجود</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Versele-Laga Oropharma</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">مکمل عضله‌ساز ماسکل پاور پلاس ۲۵۰ گرم</h3>
+              </header>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <a href="#inquiry-support" class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-accent text-on-accent px-gutter-md py-gutter-sm transition-colors duration-state-change hover:bg-warning-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">استعلام قیمت</span>
+                </a>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" class="add-to-cart-btn inline-flex items-center justify-center rounded bg-primary text-on-primary px-gutter-sm py-gutter-sm transition-opacity duration-state-change hover:opacity-90">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">افزودن به سبد خرید</span>
+                  </button>
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center rounded border border-outline-subtle bg-surface text-on-surface px-gutter-sm py-gutter-sm transition-colors duration-state-change hover:bg-surface-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">جزئیات محصول</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 4: Probac 1000 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm overflow-hidden flex flex-col justify-between transition-shadow duration-state-change hover:shadow-md">
+            <div class="bg-surface-container p-gutter-md flex items-center justify-center aspect-square relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHaKWx7t1mRvpYzr0hSD5l9rm_1rDOOg_eAt-bZ8s--RVVCbpd8cksFdjGlXmI5dh12N-IgDzX_yC4B1CrNiHBVEp1Ttua3IkOkcT-y9WpiTo9LTPv4A8upoC4tIKnapcSRc5QQNhCExggMFqvfprHlrGgzeyHYXLkrhkKuJSJ7aWPe7nsAgulFf2WX_5PsBY4cn6mDhGXYkN7mNWajKekDAYGPtXfeIQlkAJTXzPTbODCsJNB7VAywYHQ" alt="پروبیوتیک و الکترولیت پروباک ۱۰۰۰ دکتر بروکمپ" class="w-full h-full object-contain rounded" data-stitch-original-src="29049c40dc93008b===../../uploads/photo_32243735323_x-0cbb62.jpg">
+              <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center rounded-full bg-success-container text-on-success-container px-gutter-sm py-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">موجود</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Dr. Brockamp</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">پروباک ۱۰۰۰ (Probac 1000)</h3>
+              </header>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <a href="#inquiry-support" class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-accent text-on-accent px-gutter-md py-gutter-sm transition-colors duration-state-change hover:bg-warning-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">استعلام قیمت</span>
+                </a>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" class="add-to-cart-btn inline-flex items-center justify-center rounded bg-primary text-on-primary px-gutter-sm py-gutter-sm transition-opacity duration-state-change hover:opacity-90">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">افزودن به سبد خرید</span>
+                  </button>
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center rounded border border-outline-subtle bg-surface text-on-surface px-gutter-sm py-gutter-sm transition-colors duration-state-change hover:bg-surface-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">جزئیات محصول</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 5: Orni Special -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm overflow-hidden flex flex-col justify-between transition-shadow duration-state-change hover:shadow-md">
+            <div class="bg-surface-container p-gutter-md flex items-center justify-center aspect-square relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWrx0KL4rkdzKaeckuCUYXgPuqR9rI9qCAMFOCvo7Ps5I2aewrZ_H0GHWuFa_ZzVE7utXWFAJEyHbr2gCTzN75rxu45cmg76apDcc04plFzF8OcDs7i9cw8iKIur3rdbZM2pa6cjJ50PwrmLfQ1JayjnmwoSik3aOK2FO0pmb-KFssKBCKb9VHRUFg2LvMR5N9IMcvAH6LC24MCGEl4BpzegTWvnGGnb-r3FtK6ussYwRokJULV2bPJWg" alt="اورنی اسپشیال بلژیکا دی ورد" class="w-full h-full object-contain rounded" data-stitch-original-src="15a6cc3ce00653a6===../../uploads/photo_32243734394_x-b899ac.jpg">
+              <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center rounded-full bg-success-container text-on-success-container px-gutter-sm py-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">موجود</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Belgica de Weerd</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">اورنی اسپشیال (Orni Special)</h3>
+              </header>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <a href="#inquiry-support" class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-accent text-on-accent px-gutter-md py-gutter-sm transition-colors duration-state-change hover:bg-warning-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">استعلام قیمت</span>
+                </a>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" class="add-to-cart-btn inline-flex items-center justify-center rounded bg-primary text-on-primary px-gutter-sm py-gutter-sm transition-opacity duration-state-change hover:opacity-90">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">افزودن به سبد خرید</span>
+                  </button>
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center rounded border border-outline-subtle bg-surface text-on-surface px-gutter-sm py-gutter-sm transition-colors duration-state-change hover:bg-surface-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">جزئیات محصول</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 6: BelgaWormac Tablets -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm overflow-hidden flex flex-col justify-between transition-shadow duration-state-change hover:shadow-md">
+            <div class="bg-surface-container p-gutter-md flex items-center justify-center aspect-square relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC9P5MFV5Ax3FYImZrVEOU2FuuYCJGxhRYT0Req4lUhMagOfvM9dNfUFdCfWqn0iyJK5--mt0DscSwclrP5iUz_htGmS4wwgk6gRP0ldrk1Qo465m_mNl8MQBgynn9kzyQhe79QE-vpwsdY9gjCxHFGkK0yn87X6ySuKSfDEvRxGA9VM4b78VRPruwjn4D_m_pF3w1tM8sNNVFeHTU8ZuGjd7YSkN2mNrBRW8opxBV3RFv6H4kpZDji3Rqj" alt="قرص بلگاورمک ۵۰ عددی" class="w-full h-full object-contain rounded" data-stitch-original-src="6ac2680974bc6753===../../uploads/photo_32243735331_x-79f893.jpg">
+              <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center rounded-full bg-success-container text-on-success-container px-gutter-sm py-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">موجود</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Belgica de Weerd</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">قرص بلگاورمک بسته ۵۰ عددی (BelgaWormac)</h3>
+              </header>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <a href="#inquiry-support" class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-accent text-on-accent px-gutter-md py-gutter-sm transition-colors duration-state-change hover:bg-warning-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">استعلام قیمت</span>
+                </a>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" class="add-to-cart-btn inline-flex items-center justify-center rounded bg-primary text-on-primary px-gutter-sm py-gutter-sm transition-opacity duration-state-change hover:opacity-90">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">افزودن به سبد خرید</span>
+                  </button>
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center rounded border border-outline-subtle bg-surface text-on-surface px-gutter-sm py-gutter-sm transition-colors duration-state-change hover:bg-surface-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">جزئیات محصول</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 7: Cocci-Tricho-Mix -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm overflow-hidden flex flex-col justify-between transition-shadow duration-state-change hover:shadow-md">
+            <div class="bg-surface-container p-gutter-md flex items-center justify-center aspect-square relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-7zS0565Cz_eMvc204yGgTWJuuT90VIHEyB5kVJYKt5oiLsAUDHCZ9LbhGMqAPKId5sHfS-CmMyw8J174Y6lBLEV5N8ieAG7DhXSJlNp1Zvg-2vV1GXBSMkwX01In5NnMcIILBNJ2MHgEvVwCo3mThcBQwYpBlo0ZAex4WYv-5A1kPxhNZEY8doDC_xjCE66WPeFyFLKEzUHMhNC_nLixTcEgV2aqWZUGRxIdEV5IeR5sjmFJ5kI7Qjfr" alt="کوکسی تریکو میکس تراوی‌فارما" class="w-full h-full object-contain rounded" data-stitch-original-src="222dc70e7b33a97a===../../uploads/photo_32243708837_x-35808e.jpg">
+              <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center rounded-full bg-success-container text-on-success-container px-gutter-sm py-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">موجود</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Travipharma</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">پودر کوکسی تریکو میکس (Cocci-Tricho-Mix)</h3>
+              </header>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <a href="#inquiry-support" class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-accent text-on-accent px-gutter-md py-gutter-sm transition-colors duration-state-change hover:bg-warning-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">استعلام قیمت</span>
+                </a>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" class="add-to-cart-btn inline-flex items-center justify-center rounded bg-primary text-on-primary px-gutter-sm py-gutter-sm transition-opacity duration-state-change hover:opacity-90">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">افزودن به سبد خرید</span>
+                  </button>
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center rounded border border-outline-subtle bg-surface text-on-surface px-gutter-sm py-gutter-sm transition-colors duration-state-change hover:bg-surface-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">جزئیات محصول</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Product 8: Canker 100 Plus & Toltra-Guard -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm overflow-hidden flex flex-col justify-between transition-shadow duration-state-change hover:shadow-md">
+            <div class="bg-surface-container p-gutter-md flex items-center justify-center aspect-square relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9xESdayIxYgBFu-WlhdkgvGzygxsGQTbkfdDINokFLLGFwEf8FP_o8PlmtlczvnE37YqkrsXG6_r_DFlSPnusTBpDe9Ys92zysUZsSs5WH6ihC3-2GxTsr6WvVIWRD-uUCFKm7pXU2XqkRkBidLbWOaLntPHcIl395z-UlIqO3wUvLwkSB7Fb73MAH1sFrqy0T3BSqZf-PEBHaF7Ii3omvP8WHl7usTTw5kOUC7gCabE-HHXOZYd0zIE" alt="کنکر ۱۰۰ پلاس و تولترا گارد آشیوفارما" class="w-full h-full object-contain rounded" data-stitch-original-src="1378f9b37f3d6dd0===../../uploads/photo_32243739657_x-8bdd61.jpg">
+              <span class="absolute top-gutter-sm right-gutter-sm inline-flex items-center rounded-full bg-error-container text-on-error-container px-gutter-sm py-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">ناموجود</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+              <header class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Achiupharma</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">کنکر ۱۰۰ پلاس و تولترا گارد ۵۰ گرم</h3>
+              </header>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-subtle">
+                <a href="#inquiry-support" class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-accent text-on-accent px-gutter-md py-gutter-sm transition-colors duration-state-change hover:bg-warning-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">استعلام قیمت</span>
+                </a>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" disabled class="inline-flex items-center justify-center rounded bg-primary text-on-primary px-gutter-sm py-gutter-sm opacity-50 cursor-not-allowed">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">ناموجود</span>
+                  </button>
+                  <a href="../product-details/ProductDetails.html" class="inline-flex items-center justify-center rounded border border-outline-subtle bg-surface text-on-surface px-gutter-sm py-gutter-sm transition-colors duration-state-change hover:bg-surface-container">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">جزئیات محصول</span>
+                  </a>
+                </div>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us (4 Benefits) -->
+    <section class="py-section bg-surface-container">
+      <div class="max-w-7xl mx-auto px-page-margin">
+        <div class="mb-gutter-xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary mb-gutter-xs">چرا AZ | دارو و مکمل کبوتر؟</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-balance">تعهد ما به شفافیت، اصالت کالا و همراهی با پرورش‌دهندگان کبوتر</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="inline-flex self-start items-center justify-center rounded-md bg-accent-soft text-on-accent-soft p-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">category</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">تنوع محصولات</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">پوشش کامل داروهای تخصصی، مکمل‌های غذایی، ویتامین‌ها و تجهیزات نگهداری.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="inline-flex self-start items-center justify-center rounded-md bg-primary-soft text-on-primary-soft p-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">shopping_bag</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">خرید آسان</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">ثبت سریع درخواست سفارش و استعلام قیمت بدون مراحل پیچیده در موبایل و دسکتاپ.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="inline-flex self-start items-center justify-center rounded-md bg-accent-soft text-on-accent-soft p-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">support_agent</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">پشتیبانی مشتریان</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">پاسخگویی مستقیم از طریق تلگرام و تماس تلفنی برای استعلام موجودی و قیمت.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface rounded-lg border border-outline-subtle shadow-sm p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="inline-flex self-start items-center justify-center rounded-md bg-primary-soft text-on-primary-soft p-gutter-sm">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified_user</span>
+            </span>
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary">ارائه اطلاعات شفاف محصولات</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">درج مشخصات بسته‌بندی، برند و اطلاعات تولیدکننده بدون ادعاهای غیرعلمی.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Golden-Yellow Promotional Banner -->
+    <section id="inquiry-support" class="py-section bg-accent text-on-accent">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col lg:flex-row items-center justify-between gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span class="inline-flex self-start items-center rounded-full bg-surface text-primary px-gutter-md py-gutter-xs font-label text-label-sm">
+            پیشنهادهای ویژه و محصولات جدید
+          </span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-accent text-balance">
+            استعلام قیمت لحظه‌ای و اطلاع از موجودی جدیدترین محصولات
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-accent text-pretty">
+            برای دریافت لیست قیمت روز، شرایط ارسال و ثبت سفارش عمده یا تکی، مستقیماً با پشتیبانی تلگرام AZ | دارو و مکمل کبوتر در ارتباط باشید.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+          <a href="https://t.me/AZ_Pigeon_Support" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm rounded bg-primary text-on-primary px-gutter-xl py-gutter-md shadow-sm transition-opacity duration-state-change hover:opacity-90">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">استعلام قیمت در تلگرام</span>
+          </a>
+          <a href="../cart-checkout/CartCheckout.html" class="inline-flex items-center justify-center gap-gutter-sm rounded border border-primary bg-surface text-primary px-gutter-lg py-gutter-md transition-colors duration-state-change hover:bg-surface-container">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">ثبت لیست سفارش</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-primary text-on-primary pt-section pb-gutter-xl">
+    <div class="max-w-7xl mx-auto px-page-margin">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-outline">
+        <!-- Brand Info -->
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBS4d_FRKAKdkrM9-TKX7bbBF3AWuICXFI1oRs-ewZArO1rgDcQgpxWOaPmbbdc965s8P7I410ilSwiebmmDTQn0TxQUS-GAlohsvJ2YVEOeYZnc3c1ztGbUFTnqwdkOz1ejYbCZrfChDvccktQeYI1uDd17nh6Hw43PmzHXtkJfZurVgGmoVbFQI2Ga1dT3boBUqim499oUrpvS6sMj_-12Rckpfvf8ufiZ8vCXb1thaYUGqz8kY92Kllp" alt="لوگوی AZ | دارو و مکمل کبوتر" class="h-14 w-14 object-contain rounded bg-surface p-gutter-xs" data-stitch-original-src="e124fceb21328d4b===../../uploads/photo_32243635075_x-69d552.jpg">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-primary">AZ | دارو و مکمل کبوتر</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-primary-soft">
+            فروشگاه و کاتالوگ تخصصی دارو، مکمل‌های غذایی، ویتامین‌ها و تجهیزات نگهداری کبوتر با اطلاعات شفاف تولیدکننده.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-accent mb-gutter-xs">دسترسی سریع</h3>
+          <a href="../homepage/Homepage.html" class="font-body text-body-md text-primary-soft hover:text-accent">خانه</a>
+          <a href="../shop/Shop.html" class="font-body text-body-md text-primary-soft hover:text-accent">فروشگاه محصولات</a>
+          <a href="../cart-checkout/CartCheckout.html" class="font-body text-body-md text-primary-soft hover:text-accent">سبد خرید و ثبت درخواست</a>
+          <a href="../about-support/AboutSupport.html#faq" class="font-body text-body-md text-primary-soft hover:text-accent">سوالات متداول</a>
+          <a href="../about-support/AboutSupport.html#shipping" class="font-body text-body-md text-primary-soft hover:text-accent">شرایط ارسال و مرجوعی</a>
+          <a href="../about-support/AboutSupport.html#privacy" class="font-body text-body-md text-primary-soft hover:text-accent">حریم خصوصی</a>
+        </div>
+
+        <!-- Product Categories -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-accent mb-gutter-xs">دسته‌بندی محصولات</h3>
+          <a href="../shop/Shop.html?cat=medicine" class="font-body text-body-md text-primary-soft hover:text-accent">داروهای کبوتر</a>
+          <a href="../shop/Shop.html?cat=supplement" class="font-body text-body-md text-primary-soft hover:text-accent">مکمل‌های غذایی</a>
+          <a href="../shop/Shop.html?cat=vitamin" class="font-body text-body-md text-primary-soft hover:text-accent">ویتامین‌ها</a>
+          <a href="../shop/Shop.html?cat=booster" class="font-body text-body-md text-primary-soft hover:text-accent">محصولات تقویتی</a>
+          <a href="../shop/Shop.html?cat=hygiene" class="font-body text-body-md text-primary-soft hover:text-accent">محصولات بهداشتی و مراقبتی</a>
+          <a href="../shop/Shop.html?cat=equipment" class="font-body text-body-md text-primary-soft hover:text-accent">تجهیزات و لوازم کبوتر</a>
+        </div>
+
+        <!-- Contact Placeholders -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-accent mb-gutter-xs">اطلاعات تماس (قابل ویرایش)</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-primary-soft">تلفن پشتیبانی: <a href="tel:09123797499" dir="ltr" class="inline-block tabular-nums hover:text-accent">09123797499</a></p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-primary-soft">تلگرام و واتساپ استعلام قیمت: @AZ_Pigeon_Support</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-primary-soft">نشانی: تهران، یافت‌آباد، خیابان غفاری</p>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <a href="https://t.me/AZ_Pigeon_Support" target="_blank" rel="noopener noreferrer" aria-label="تلگرام" class="inline-flex items-center justify-center rounded-full bg-surface-container text-primary p-gutter-xs hover:bg-accent">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+            </a>
+            <a href="../about-support/AboutSupport.html#contact" aria-label="اینستاگرام" class="inline-flex items-center justify-center rounded-full bg-surface-container text-primary p-gutter-xs hover:bg-accent">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Legal & Veterinary Compliance -->
+      <div class="pt-gutter-lg flex flex-col md:flex-row items-center justify-between gap-gutter-md">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-primary-soft">
+          توجه قانونی و دامپزشکی: فروش داروهای دامپزشکی تحت نظارت و صرفاً برای خریداران مجاز قانونی انجام می‌شود. اطلاعات درج‌شده صرفاً بر اساس مشخصات تاییدشده تولیدکننده است.
+        </p>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-accent shrink-0">
+          © ۱۴۰۵ AZ | دارو و مکمل کبوتر
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.hidden = !mobileMenu.hidden;
+      });
+    }
+    const cartCountEl = document.getElementById('header-cart-count');
+    let cartCount = 2;
+    document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        cartCount += 1;
+        if (cartCountEl) {
+          cartCountEl.textContent = cartCount.toLocaleString('fa-IR');
+        }
+        const span = btn.querySelector('span');
+        if (span) {
+          const prev = span.textContent;
+          span.textContent = 'اضافه شد';
+          setTimeout(() => { span.textContent = prev; }, 1200);
+        }
+      });
+    });
+  </script>
+
+
+</body></html>
